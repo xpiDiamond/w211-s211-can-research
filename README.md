@@ -1,6 +1,10 @@
 # Mercedes-Benz W211 / S211 CAN Research
 
-International community research for Mercedes-Benz W211 sedans and S211 wagons, initially emphasizing the 2006 pre-facelift E500 4MATIC. All variants and languages are welcome. This is independent research, not an official Mercedes-Benz resource.
+International community research for Mercedes-Benz W211 sedans and S211 wagons, initially emphasizing the 2006 pre-facelift E500 4MATIC. CAN-B and CAN-C contributions from every Mercedes-Benz chassis, model, market and year are welcome, in any language. Shared identifiers or software heritage are research leads, not proof of equivalent payload layouts or behavior; record the source vehicle and validate applicability independently. This is independent research, not an official Mercedes-Benz resource.
+
+**Alle Mercedes-Benz Baureihen willkommen. · Se aceptan todos los modelos de Mercedes-Benz. · Toutes les séries Mercedes-Benz sont bienvenues. · Zapraszamy do badań wszystkich modeli Mercedes-Benz. · Принимаются данные по всем моделям Mercedes-Benz. · Tüm Mercedes-Benz modelleri kabul edilir. · Todos os modelos Mercedes-Benz são bem-vindos. · 欢迎所有奔驰车型的 CAN 数据。 · メルセデス・ベンツの全車種の CAN データを歓迎します。**
+
+
 
 **Language / Sprache / Idioma / Langue / Język / Язык / Dil / Idioma / 语言:** [English](#english) · [Deutsch](#deutsch) · [Español](#español) · [Français](#français) · [Polski](#polski) · [Русский](#русский) · [Türkçe](#türkçe) · [Português](#português) · [中文](#中文) · [日本語](#日本語)
 
