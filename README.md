@@ -2,7 +2,7 @@
 
 International community research for Mercedes-Benz W211 sedans and S211 wagons, initially emphasizing the 2006 pre-facelift E500 4MATIC. All variants and languages are welcome. This is independent research, not an official Mercedes-Benz resource.
 
-**Language / Sprache / Idioma / Langue / Język / Язык / Dil / Idioma / 语言:** [English](#english) · [Deutsch](#deutsch) · [Español](#español) · [Français](#français) · [Polski](#polski) · [Русский](#русский) · [Türkçe](#türkçe) · [Português](#português) · [中文](#中文)
+**Language / Sprache / Idioma / Langue / Język / Язык / Dil / Idioma / 语言:** [English](#english) · [Deutsch](#deutsch) · [Español](#español) · [Français](#français) · [Polski](#polski) · [Русский](#русский) · [Türkçe](#türkçe) · [Português](#português) · [中文](#中文) · [日本語](#日本語)
 
 ## English
 
@@ -86,10 +86,34 @@ Use [Issues](../../issues) para descobertas/correções e [Discussions](../../di
 
 ## 中文
 
-欢迎参与！您可以使用中文或任何其他语言提交资料。本项目欢迎所有 W211/S211 车型的研究，包括暂缓或曾被排除的功能：数字仪表盘、原厂仪表及警告、诊断和网关、CAN-B/C、电源及休眠、扩展显示、CarPlay/MOST/COMAND、授权的远程及舒适功能、被动 CAN 记录及台架仿真。完整研究清单见英文部分。
+欢迎参与！您可以使用中文或任何其他语言提交资料。本项目欢迎所有 W211/S211 车型的研究，包括暂缓或曾被排除的功能：数字仪表盘、原厂仪表及警告、诊断和网关、CAN-B/C、电源及休眠、扩展显示、CarPlay/MOST/COMAND、授权的远程及舒适功能、被动 CAN 记录及台架仿真。详细研究范围如下（研究不等于批准实施）：
+
+- 数字仪表：车速、发动机转速、燃油、冷却液温度、挡位及变速箱模式、定速巡航状态与设定车速、总里程、小计里程、真实里程保护、单位与格式。
+- 原厂警告与状态：ABS、ESP、BAS、SBC/制动、SRS、AIRMATIC、电池/充电、胎压警告及各轮胎压力、警告文字和声音、转向灯/危险警告灯/远光灯、照明/亮度、车门/发动机舱盖/电动尾门。
+- 可靠性：点火/钥匙、唤醒休眠、功耗、启动关机、陈旧或无效数据、故障安全及恢复、保留原厂电子模块及诊断、可逆安装、外壳光学、昼夜可读性、网关和模拟信号转 CAN。
+- 扩展显示：奔驰/AMG 主题、车外温度/时钟、油耗/续航、ASSYST PLUS、电池电压、变速箱温度、悬架高度/模式、仪表导航与文字、方向盘/菜单按键配置、更新、车载诊断、HUD。
+- 信息娱乐：CarPlay、流媒体、电话、Siri、SiriusXM、COMAND、原厂电话/导航、MOST 光纤、功放/扬声器、前后声道平衡、低音炮、麦克风、方向盘音频控制、CD/CDC、Android Auto、AirPlay、HDMI、方向盘改装及换挡拨片概念。
+- 未来控制器：手机界面、远程监测和经授权的原厂支持接口，包括发动机启停、车锁、尾门、车窗、后视镜、照明、个性化配置、无钥匙进入/钥匙/NFC、空调/温度、定时或温度触发启动、电池/故障/安全提醒、远程诊断、移动网络/Wi-Fi、GPS/电子围栏、CAN 记录及自定义界面。仅限研究，保留原厂认证、安全联锁及防盗系统。
+- CAN 与测试：CAN-B/C 标识符、DLC、位/字节布局、单位及比例、周期、有效性、拓扑、线束/连接器、模块/网关行为、合法共享的被动记录、DBC、技术文档、诊断实际值、同步双通道记录仪、可配置速率、容错及高速接口、可复用线束、仪表/网关台架、隔离仿真、离线回放、数据丢失和回归测试。注明年份、车身及配置。
 
 请在 [Issues](../../issues) 提交发现或更正，在 [Discussions](../../discussions) 提问交流。注明车型、年份、车身形式、配置、网络、CAN ID（十六进制）、DLC、信号含义、单位/比例、测试条件、来源及发布许可。注明实测、已发表、推断或仿真。在车辆上仅允许被动读取；不得注入 CAN 报文、绕过安全保护或发布 VIN、凭据及未经授权的数据。
 
+## 日本語
+
+
+
+ようこそ！日本語を含むあらゆる言語での投稿を歓迎します。Mercedes-Benz W211 セダンおよび S211 ワゴンの全仕様が対象です。現在の優先課題だけでなく、延期・除外された機能も研究対象とします。研究への参加は実装や実車での能動的な試験を許可するものではありません。
+
+- **デジタルメーター：** 車速、エンジン回転数、燃料残量、冷却水温、選択ギアと変速モード、クルーズコントロールの作動状態・設定速度、積算走行距離、トリップ距離、正確な走行距離の保持、単位・表示形式。
+- **純正警告・状態：** ABS、ESP、BAS、SBC/ブレーキ、SRS、AIRMATIC、充電・バッテリー、その他警告、純正警告メッセージ・警告音、TPMS 警告と各タイヤ空気圧、方向指示器・ハザード・ハイビーム、外部照明・調光、ドア・ボンネット・電動テールゲートの状態。
+- **信頼性・取り付け：** イグニッション/キー状態、ウェイク・スリープ、消費電力、起動・終了、古いデータや無効データの検出、フェイルセーフ・復旧、純正電子機器と診断機能の保持、原状復帰可能な取り付け、筐体・光学設計、昼夜の視認性、ゲートウェイとアナログ信号の CAN 変換。
+- **追加表示：** Mercedes/AMG テーマ、外気温・時計、燃費・航続距離、ASSYST PLUS、バッテリー電圧、トランスミッション温度、車高・サスペンションモード、メーター内ナビゲーション・文字表示、ステアリング/メニュー操作の設定、更新、車載診断表示、HUD。
+- **インフォテインメント：** CarPlay、音楽ストリーミング、通話、Siri、SiriusXM チューナー/アプリ、COMAND、純正電話・ナビ、MOST 光ファイバー、アンプ・スピーカー、フェーダー、サブウーファー、マイク、ステアリングの音響操作、CD/CDC、Android Auto、AirPlay、HDMI、ステアリング交換・パドルシフトの構想。
+- **将来のコントローラー：** スマートフォン画面、遠隔監視、メーカーがサポートする認可済みのインターフェースによるエンジン始動・停止、ドアロック、テールゲート、窓、ミラー、照明、ユーザープロファイル、キーレスエントリー/キー/NFC、空調・温度、時刻/温度による始動、バッテリー・故障・セキュリティ通知、遠隔診断、モバイル通信/Wi-Fi、GPS/ジオフェンス、CAN 記録・独自表示操作画面。研究のみ。純正認証、安全インターロック、イモビライザーを維持します。
+- **CAN・試験環境：** CAN-B/C ID、DLC、ビット・バイト配置、単位/スケーリング、更新周期、有効性、トポロジー、配線/コネクター、ECU・ゲートウェイ動作、合法的に共有できる受動ログ、DBC、技術資料、診断実測値、同期式2チャンネルロガー、可変通信速度、フォールトトレラントおよび高速 CAN インターフェース、再利用可能なハーネス、メーター/ゲートウェイのベンチ、隔離シミュレーション、オフライン再生、データ欠落・回帰試験。年式・車体形式・装備を明記してください。
+
+**投稿方法：** 調査結果や訂正は [Issues](../../issues)、質問や交流は [Discussions](../../discussions) へ。車種・年式・車体形式、装備、ネットワーク、CAN ID（16進数）、DLC、信号の意味、単位・スケール、試験条件、出典、公開許可を記載してください。実測・公開資料・推定・シミュレーションの区別を明示してください。実車では受動的な読み取りのみ。CAN メッセージの注入、安全/盗難防止機能の回避、未許可の操作、VIN・認証情報・個人情報・公開権限のないデータの掲載は禁止します。技術用語と数値は英語版を基準に確認してください。
+
 ---
 
-The German and Spanish guides cover the full research-topic inventory in condensed form; the other localized sections are introductory guides. Community corrections and more complete translations are welcome. No private project files or proprietary CAN data are published here.
+The German, Spanish, Chinese (Simplified), and Japanese guides cover the full research-topic inventory in condensed form; the other localized sections are introductory guides. Community corrections and more complete translations are welcome. No private project files or proprietary CAN data are published here.
